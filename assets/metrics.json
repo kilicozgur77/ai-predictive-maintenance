@@ -1,0 +1,16 @@
+{
+  "total_operating_hours": 300,
+  "healthy_baseline_train_hours": 110,
+  "fault_onset_hour": 160,
+  "first_ai_alarm_hour": 160,
+  "early_warning_lead_time_hours": 139,
+  "roc_auc": 1.0,
+  "precision": 0.9929,
+  "recall": 1.0,
+  "unseen_healthy_false_positive_rate": 0.02,
+  "char_freqs_at_1500rpm": {
+    "shaft_hz": 25.0,
+    "bpfo_hz": 87.42,
+    "bpfi_hz": 137.58
+  }
+}
